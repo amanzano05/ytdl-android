@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">YTDL</string>
+    <string name="download_channel_name">Downloads</string>
+    <string name="download_channel_desc">Video download progress</string>
+    <color name="ic_launcher_background">#1B1B1B</color>
+</resources>
